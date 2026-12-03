@@ -1,6 +1,6 @@
 Project README.md template from: https://github.com/juhkast/laurea-web-development-1/blob/main/Github%20ohjeita/readme-template.md
 
-This is the Project-1 Redone.
+This is the Project-1 Redone. I ran out of ideas AND time.
 
 # GIB (Game Item Budget) Manager (Päivitetty versio)
 
@@ -24,26 +24,21 @@ Tämä on suuniteltu videopeli pelaajille, jotka huluavata helpomman ajan hallit
 - Jos sivusto löyttää ainakin yhden asian listasta ja budjetin, se kirjoittaa:
   - Kaikkien asioiden yhteinen hinta listasta.
   - Jäljellä oleva raha/hinta laskusta.
-  - Toiseen listaan asioita, mitä suosittelee mitä voisi poistaa ensimäisestä listasta.
 - Sivusto automaatisesti tallentaa listan ja lataa sen kun sivu aukeaa uudelleen.
 - Käyttäjä voi myös tallentaa listan kolmeen eri lista tiedostoon ja ladata ne myöhemmin.
 
 ### Rautalankamalli / luonnos
 
-![Vanhentunut Rautalankamalli](README_Images/WireFrameOfProjektIdea.jpg)
+![Vanhentunut Rautalankamalli](Img4README/WireFrameOfProjektIdea.jpg)
 
 Vanha piiretty rautalankamalli
 
 ## Verkkolinkit
 
-- **Julkaistu Sovellus (Päivitetty):** [Github Page linkki]()
-- **GitHub-repositorio (Päivitetty:)** [Sinä olet jo siinä. (x2)]()
-- **Projektin videoesittely (Päivitetty)** [Youtube Linkki]()
-
-- **Julkaistu sovellus (Alkuperäinen):** [Github Page Linkki](https://marlins3rdgituser.github.io/Frontend-Web-Development_Project-1/)
-- **GitHub-repositorio (Alkuperäinen):** [GitHub Linkki](https://github.com/Marlins3rdGitUser/Frontend-Web-Development_Project-1/tree/main)
-- **Projektin videoesittely (Alkuperäinen):** [Youtube Linkki](https://youtu.be/THj1jxm4ID0)
-
+### Nykyinen versio
+- **Julkaistu Sovellus (Päivitetty):** [Github Page linkki](https://marlins3rdgituser.github.io/Frontend-Web-Development_Project-3/)
+- **GitHub-repositorio (Päivitetty:)** [Sinä olet jo siinä. (x2)](https://github.com/Marlins3rdGitUser/Frontend-Web-Development_Project-3)
+- **Projektin videoesittely (Päivitetty)** [Laurea Media (Unlisted)](https://video.laurea.fi/media/t/0_zipa174t)
   
 ## Tietoja sovelluksesta
 
@@ -56,7 +51,7 @@ Sitten verkosovellus käyttää näitä arvoja tulostaakseen jäljellä oleva vi
 - HTML – Sivun rakenne
 - CSS (Bootstrap) – Ulkoasu ja asettelu
 - JavaScript (JSquery) – Toiminnallisuus ja DOM-skriptaus
-- LocalStorage - Tallentaakseen & Lataakseen Listan
+- LocalStorage - Tallentaakseen & Lataakseen Listoja
 
 ## Sovelluksen käyttö
 
@@ -67,14 +62,10 @@ Verkkosovelluksen pääkäyttö:
 2-1. Tee tämä niin monta kertaa kun haluat, kunnes riittää.
 3. Lisää budjetti "Budget" alueelle.
 4. Jos teit ylemmät oikein, niin "Total Cost" ja "Remaining" alueilla tulisi olla laskujen tulokset.
-5. Jos "Remaining" alueen arvo on negatiivinen, niin voi painaa kysymys merkki nappia näyttääkseen toisen listan, missä on lista tavaroit joita voisi poistaa.
 
-Verkosovelluksesta löytyy myös "Save current list" ja "Load saved list" nappit, mikä antaa tallentaa ja ladata listat.
+Voit myös tallentaa listan kolmeen eri tallennus alueeseen. Sivusto myös automaattisesti tallentaa muutoksia.
 
-1. Tee ylhäällä olevat askeleet.
-2. Paina "Save current list" kun olet valmis.
-3. Sulje verkkosovellus ja avaa se uudelleen.
-4. Paina "Load saved list" ja nytten lista on tullut takaisin.
+Nämä muutokset näkyvät kun lataat sivun uudelleen.
 
 ## Sovelluksen käynnistäminen paikallisesti
 
@@ -84,36 +75,40 @@ Verkosovelluksesta löytyy myös "Save current list" ja "Load saved list" nappit
 
 ## Kuvakaappaukset
 
-![Kuvakaapaus1](README_Images/ProjectFunctionalScreenshot1.png)
-![Kuvakaapaus2](README_Images/ProjectFunctionalScreenshot2.png)
+![Kuvakaapaus1](Img4README/Image1.png)
+![Kuvakaapaus2](Img4README/Image2.png)
 
 ## Tunnetut virheet / puutteet
 
 **Ei tunnettuja virheitä.**
 
+Sivustosta puutuu tyylitys.
+
+Sivustosta puuttuu toisen sivun toiminto täysin.
+
 ## Oma arvio ja oppimisen reflektointi
 
 - Missä onnistuin?
-  - Toimintojen luomisessa.
+  - Toimintojen luomisessa. (Osittain.)
 
 - Mikä oli haastavaa?
-  - Tyylien luominen ja oikean näkymän saaminen.
+  - jQuery ymmärtäminen.
 
 - Mitä parantaisin, jos aikaa olisi enemmän?
-  - Yliaikaa oli otettu. Ei voi tehdä enempää.
+  - Tehdä toisen sivun ja TEHDÄ TYYLIT TÄYSIN.
 
 - Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-  - Että jotkut asiat ovat todella yksinkertaisia tai TODELLA monimutkaisia. Riippuu kontekstista.
+  - Miten käyttä jQueryä.
 
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-  - None
+  - jQueryn käyttöä ja Bootstrapin käyttöä.
 
 - Oma arvio projektista: **00/00 pistettä**
 
 ## Lähteet ja kiitokset
 
-- [Bootstrap]()
-- [JSquery]()
+- [Bootstrap 5.3 (Documentation Page)](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [JSquery (Documentation Page)](https://api.jquery.com/)
 - [Kursin workshop materiaali](https://github.com/juhkast/laurea-web-development-1/tree/main)
 - [Omat aikasemmat kursi workshop vastaukset](https://github.com/Marlins3rdGitUser/Frontend-Web-Development)
 - Visual Studio Code'n auto-complete (En tiedä mikä se on, mutta se autaa nopeuttamaan kirjoittamista.)
