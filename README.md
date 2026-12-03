@@ -103,7 +103,10 @@ Sivustosta puuttuu toisen sivun toiminto täysin.
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
   - jQueryn käyttöä ja Bootstrapin käyttöä.
 
-- Oma arvio projektista: **00/00 pistettä**
+- Oma arvio projektista: **06/10 pistettä**
+  - Toiminto jäi tekemättä
+  - Ei ollut mitään uutta
+  - Tyylitys OLI TÄYSIN TEKEMÄTTÄ.
 
 ## Lähteet ja kiitokset
 
