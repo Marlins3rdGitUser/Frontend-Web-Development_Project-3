@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Bootstrap CSS (& External Style File just in case.)-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- JQuery JavaScript (Scripts in an external js file.) -->
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script src="js/scripts.js"></script>
+    
+    <title>G.I.B Manager</title>
+</head>
+    <body>
+        <header>
+            <h1>GAME ITEM BUDGET <br> MANAGER</H1>
+        </header>
+        <main>
+            <section id="primaryList">
+                <div id="topButtons">
+                    <form id="itemListForm">
+                        <div id="itemNameDiv"> 
+                            <label for="itemName"> Item name: </label>
+                            <input type="text" id="itemNameInput">
+                            <span id="itemNameError" class="border border-danger p-1"></span>
+                        </div>
+                        <div id="itemCostDiv">
+                            <label for="itemCost"> Item cost: </label>
+                            <input type="number" id="itemCostInput">
+                            <span id="itemCostError" class="border border-danger p-1"></span>
+                        </div>
+                        <div id="itemWeightDiv">
+                            <label for="itemWeight"> Importance: </label>
+                            <input type="number" id="itemWeightInput">
+                            <span id="itemWeightError" class="border border-danger p-1"></span>
+                        </div>
+                        <button id="buttonAddItem">Add</button>
+                    </form>
+                    <div id="listsAndSettings">
+                        <button class="overlaySaveListToggle">List Saves</button>
+                        <label for="budgetInput">Budget:</label>
+                        <input type="number" id="budgetInput" placeholder="">
+                    </div>
+                </div>
+                <table id="itemTable">
+                    <thead>
+                        <tr>
+                            <th>Item name</th>
+                            <th>Item cost</th>
+                            <th>Importance</th>
+                            <th>Remove</th>
+                        </tr>
+                    </thead>
+                    <tbody id="itemTableBody">
+                    </tbody>
+                </table>
+                <div id="results">
+                    <label for="totalCostText">Total cost:</label>
+                    <input type="number" id="totalCostText" readonly>
+                    <span style="padding: 0.5rem"></span>
+                    <label for="remainingBudgetText">Remaining:</label>
+                    <input type="number" id="remainingBudgetText" readonly>
+                    <span style="padding: 1rem;"></span>
+                    <button class="buttonSwitchLists">Removal Recomendation</button>
+                </div>
+            </section>
+
+
+
+            <overlay id="listSavesOverlay">
+                <div>
+                    <div>
+                        <h2>Save/Load your list.</h2>
+                        <div id="saveList1">
+                            <p id="saveList1Status">Save 1: Unknown</p>
+                            <button id="buttonSaveList1">Save</button>
+                            <button id="buttonLoadList1">Load</button> 
+                        </div>
+                        <div id="saveList2">
+                            <p id="saveList2Status">Save 2: Unknown</p>
+                            <button id="buttonSaveList2">Save</button>
+                            <button id="buttonLoadList2">Load</button>
+                        </div>
+                        <div id="saveList3">
+                            <p id="saveList3Status">Save 3: Unknown</p>
+                            <button id="buttonSaveList3">Save</button>
+                            <button id="buttonLoadList3">Load</button> 
+                        </div>
+                        <button class="overlaySaveListToggle">Close</button>
+                    </div>
+                </div>
+
+            </overlay>
+
+
+
+            <section id="removalList">
+                <div id="topSection">
+                    <h2>Recommended to remove.</h2>   
+                </div>
+                <table id="removalTable">
+                    <thead>
+                        <tr>
+                            <th>Item name</th>
+                            <th>Item cost</th>
+                            <th>Importance</th>
+                        </tr>
+                    </thead>
+                    <tbody id="removalTableBody">
+                    </tbody>
+                </table>
+                <div id="midSection">
+                    <h2>Recommended to keep.</h2>
+                </div>
+                <table id="noRemovalTable">
+                    <thead>
+                        <tr>
+                            <th>Item name</th>
+                            <th>Item cost</th>
+                            <th>Importance</th>
+                        </tr>
+                    </thead>
+                    <tbody id="noRemovalTableBody">
+                    </tbody>
+                </table>
+                <h1 id="message">I did not have time for this.</h1>
+                <div id="bottomSection">
+                <div id="other">
+                    <lable for="overBudgetText">Overbudget </lable>
+                    <input type="number" id="overBudgetText" readonly>
+                    <button class="buttonSwitchLists">Return to the list.</button>
+                </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
