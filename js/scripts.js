@@ -57,11 +57,13 @@ $(document).ready(function() {
             $('#itemCostInput').val('');
             $('#itemWeightInput').val('');
         };
+        saveListAuto();
     });
 
     // Remove the item from the list when the remove button is clicked. Class version to prevent breaking. Thanks auto complete.
     $(document).on('click', '.buttonRemoveItem', function() {
         $(this).closest('tr').remove();
+        saveListAuto();
     });
 
     // Whenver the budget value changes, we call a function.
@@ -110,6 +112,8 @@ $(document).ready(function() {
         });
         // Then we save the array in LocalStorage in JSON format.
         localStorage.setItem('saveList1', JSON.stringify(itemList));
+        // We also save the budget value. Just in case.
+        localStorage.setItem('saveList1Budget', parseFloat($('#budgetInput').val()));
         // Now we update the status to say "SAVED!"
         $('#saveList1Status').text('Save 1: SAVED!');
     });
@@ -124,6 +128,8 @@ $(document).ready(function() {
             $.each(itemList, function(index, item) {
                 $('#itemTableBody').append('<tr><td>' + item.name + '</td><td>' + item.cost + '</td><td>' + item.weight + '</td><td><button class="buttonRemoveItem">Remove</button></td></tr>');
             });
+            // Now we load the Budget.
+            $('#budgetInput').val(localStorage.getItem('saveList1Budget'));
             // Now we update the status to say "LOADED!"
             $('#saveList1Status').text('Save 1: LOADED!');
             calculateBudget();
@@ -140,6 +146,7 @@ $(document).ready(function() {
             itemList.push({ name: itemName, cost: itemCost, weight: itemWeight });
         });
         localStorage.setItem('saveList2', JSON.stringify(itemList));
+        localStorage.setItem('saveList2Budget', parseFloat($('#budgetInput').val()));
         $('#saveList2Status').text('Save 2: SAVED!');
     });
     $('#buttonLoadList2').click(function() {
@@ -149,6 +156,7 @@ $(document).ready(function() {
             $.each(itemList, function(index, item) {
                 $('#itemTableBody').append('<tr><td>' + item.name + '</td><td>' + item.cost + '</td><td>' + item.weight + '</td><td><button class="buttonRemoveItem">Remove</button></td></tr>');
             });
+            $('#budgetInput').val(localStorage.getItem('saveList2Budget'));
             $('#saveList2Status').text('Save 2: LOADED!');
             calculateBudget();
         }
@@ -162,6 +170,7 @@ $(document).ready(function() {
             itemList.push({ name: itemName, cost: itemCost, weight: itemWeight });
         });
         localStorage.setItem('saveList3', JSON.stringify(itemList));
+        localStorage.setItem('saveList3Budget', parseFloat($('#budgetInput').val()));
         $('#saveList3Status').text('Save 3: SAVED!');
     });
     $('#buttonLoadList3').click(function() {
@@ -171,6 +180,7 @@ $(document).ready(function() {
             $.each(itemList, function(index, item) {
                 $('#itemTableBody').append('<tr><td>' + item.name + '</td><td>' + item.cost + '</td><td>' + item.weight + '</td><td><button class="buttonRemoveItem">Remove</button></td></tr>');
             });
+            $('#budgetInput').val(localStorage.getItem('saveList3Budget'));
             $('#saveList3Status').text('Save 3: LOADED!');
             calculateBudget();
         }
@@ -187,6 +197,7 @@ $(document).ready(function() {
             itemList.push({ name: itemName, cost: itemCost, weight: itemWeight });
         });
         localStorage.setItem('saveListAuto', JSON.stringify(itemList));
+        localStorage.setItem('saveListAutoBudget', parseFloat($('#budgetInput').val()));
     };
     // Loads the automatically saved list when the page is loaded.
     if (localStorage.getItem('saveListAuto')) {
@@ -195,6 +206,7 @@ $(document).ready(function() {
         $.each(itemList, function(index, item) {
             $('#itemTableBody').append('<tr><td>' + item.name + '</td><td>' + item.cost + '</td><td>' + item.weight + '</td><td><button class="buttonRemoveItem">Remove</button></td></tr>');
         });
+        $('#budgetInput').val(localStorage.getItem('saveListAutoBudget'));
     };
 
     // Checks if the list saves contain anything. Updates the status text relevant to slot.
